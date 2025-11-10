@@ -1,0 +1,22 @@
+.primary-btn {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 10 20;
+    -fx-background-radius: 8;
+}
+
+.primary-btn:hover {
+    -fx-background-color: #2980b9;
+}
+
+.secondary-btn {
+    -fx-background-color: #95a5a6;
+    -fx-text-fill: white;
+    -fx-padding: 10 20;
+    -fx-background-radius: 8;
+}
+
+.secondary-btn:hover {
+    -fx-background-color: #7f8c8d;
+}/* JavaFX CSS - Leave this comment until you have at least create one rule which uses -fx-Property */
